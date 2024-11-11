@@ -1,0 +1,1 @@
+- [ ] Dig into the disappearance of the oscillations I suspect there is a fundamental lesson to be learned there
